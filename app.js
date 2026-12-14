@@ -127,7 +127,7 @@ function calculateHospitalStats(dataArray) {
         if (dataArray[i].status === "critical") {
             criticalCount++;
         }
-        if (dataArray[i].heartRate > 0 && dataArray[i].heartRate !== null) {
+        if (Number.isFinite(dataArray[i].heartRate)) {
             totalHeartRate = totalHeartRate + dataArray[i].heartRate;
         }
     }
