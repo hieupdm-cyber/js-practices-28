@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website</title>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><h1>MediCore System</h1></header>
+  <main>
+    <section>
+        <form action="#" method="post" id="searchForm">
+            <label for="search">Tìm kiếm bệnh nhân</label>
+            <input type="text" id="search" placeholder="Nhập mã bệnh nhân">
+            <input type="submit" value="Tìm">
+            <p id="searchResult"></p>
+        </form>
+    </section>
+    <section>
+        <h3>Danh sách các bệnh nhân nguy kịch</h3>
+        <ul id="criticalPatientList">
+            <li>Loading...</li>
+        </ul>
+    </section>
+    <section>
+        <h4>Thống kê</h4>
+        <table border="1">
+            <thead>
+                <tr>
+                    <td>Số bệnh nhân nguy kịch</td>
+                    <td>Tổng số nhịp tim</td>
+                </tr>
+            </thead>
+            <tbody id="stats">
+            </tbody>
+        </table>
+    </section>
+  </main>
+  <footer>Copyright &copy; 2026 MediCore System. All rights reserved.</footer>
+</body>
+</html>
